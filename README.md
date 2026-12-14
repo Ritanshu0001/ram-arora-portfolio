@@ -1,8 +1,8 @@
 # Ram Arora Portfolio
 
-A responsive static portfolio focused on marketing, sales and business analytics, with a finance foundation, prepared for ramarora09.com.
+A responsive static portfolio focused on finance, marketing and operations, prepared for ramarora09.com.
 
-Includes a professional portrait, biography, education, marketing, analytics and research projects, twelve filterable certificate previews (marketing and sales, data and analytics, strategy and operations, finance and markets), contact links and an updated one-page resume. HR Professional App Design has been removed from the portfolio and CV.
+Includes a professional portrait, biography, education, finance research and marketing and operations projects, twelve filterable certificate previews (finance and markets, marketing and sales, operations and strategy, Excel and Power BI), contact links and an updated one-page resume. HR Professional App Design has been removed from the portfolio and CV.
 
 ## Run or deploy
 

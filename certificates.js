@@ -4,10 +4,10 @@
   const filters = [...document.querySelectorAll('[data-filter]')];
   const results = document.getElementById('certificate-results');
   const categoryLabels = {
+    finance: 'finance and markets ',
     marketing: 'marketing and sales ',
-    analytics: 'data and analytics ',
-    strategy: 'strategy and operations ',
-    finance: 'finance and markets '
+    operations: 'operations and strategy ',
+    tools: 'Excel and Power BI '
   };
   filters.forEach(button => button.addEventListener('click', () => {
     const category = button.dataset.filter;
