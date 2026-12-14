@@ -105,3 +105,17 @@
 .growth-list li span{color:#202631;font-weight:600}
 @media(max-width:900px){.growth-list{grid-template-columns:1fr}}
 @media(max-width:700px){.about-copy .aspiration p{font-size:17px}.growth-list li{grid-template-columns:1fr;gap:4px;font-size:13px}}
+
+/* LinkedIn and GitHub logo buttons */
+.social-buttons{display:flex;gap:12px;flex-wrap:wrap}
+.social-button{display:inline-flex;align-items:center;gap:10px;height:56px;padding:0 20px;border:1px solid #3d414c;border-radius:3px;color:#f2f2f4;font-size:12px;font-weight:600;letter-spacing:.02em;background:#ffffff08;transition:border-color .2s,background .2s,color .2s}
+.social-button .brand-icon{flex-shrink:0}
+.social-linkedin .brand-icon{color:#0a66c2;background:#fff;border-radius:3px}
+.social-github .brand-icon{color:#fff}
+.social-linkedin:hover{border-color:#0a66c2;background:#0a66c21f}
+.social-github:hover{border-color:#f2f2f4;background:#ffffff14}
+.contact-social{display:inline-flex;align-items:center;gap:8px}
+.contact-social .brand-icon{width:16px;height:16px}
+.contact-social:first-child .brand-icon{color:#0a66c2}
+.contact-social:nth-child(2) .brand-icon{color:#181717}
+@media(max-width:700px){.hero-actions{flex-wrap:wrap!important;gap:14px!important}.social-button{height:48px;padding:0 16px;font-size:11px}}
