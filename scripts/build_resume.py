@@ -90,12 +90,12 @@ c.restoreState()
 y = min(y, H - 99)
 
 section('Professional summary')
-para('Economics (Honors) graduate pursuing an MBA at Lovely Professional University, with a co-authored corporate finance study selected for publication, a brand and sales project that reported INR 51,650 in team sales, and introductory Six Sigma coursework. Seeking early-career opportunities in finance, marketing and operations; works mainly in Excel and is learning Power BI.')
+para('Economics (Honors) graduate pursuing an MBA at Lovely Professional University, with a co-authored corporate finance study selected for publication, a brand and sales project that reported INR 51,650 in team sales. Seeking early-career opportunities in finance, marketing and operations; works mainly in Excel and is learning Power BI.')
 
 section('Skills and interests')
 para('<b>Finance:</b> Financial Statement &amp; Ratio Analysis, Capital Structure, Peer Benchmarking, Capital Markets, Accounting Basics')
 para('<b>Marketing and sales:</b> Digital Marketing, Social Media (Instagram), STP, Branding &amp; Packaging, Sales')
-para('<b>Operations:</b> Business Operations, Process Improvement basics, Six Sigma Foundations (basic)')
+para('<b>Operations:</b> Business Operations, Process Mapping, Process Improvement basics')
 para('<b>Tools:</b> MS Excel, PowerPoint, Google Sheets, MS Office, Power BI (beginner)')
 para('<b>Strengths:</b> Communication, Negotiation, Adaptability, Problem Solving')
 para('<b>Languages:</b> English, Hindi, Punjabi')
@@ -129,7 +129,7 @@ para('LinkedIn Learning unless noted.', size=8.1, leading=10, color=MUTED, gap=2
 certificate_groups = [
  ('Finance &amp; markets', 'Derivatives Fundamentals (Nov 2026); Understanding Capital Markets (Nov 2026); Corporate Finance Foundations, Asset Classes and Financial Market Fundamentals, Managing Your Personal Investments (Oct 2026); NISM Series XII - Securities Market Foundation; Financial Markets Management, NSQF Level 4, CBSE / NSE Academy (May 2023); Excel Modelling and Stock Trading; NISM Series V-A - Mutual Fund Distributor (pursuing)'),
  ('Marketing &amp; sales', 'Digital Marketing Foundations (Dec 2026); Prepare Yourself for a Career in Sales (Dec 2026)'),
- ('Operations &amp; strategy', 'Six Sigma Foundations (Nov 2026); Artificial Intelligence and Business Strategy (Sep 2026); AI Literacy Essentials Program, EY'),
+ ('Operations &amp; strategy', 'Artificial Intelligence and Business Strategy (Sep 2026); AI Literacy Essentials Program, EY'),
  ('Excel &amp; Power BI', 'Excel: Managing and Analyzing Data (Nov 2026); Power BI Essential Training (Nov 2026)'),
 ]
 for label, text in certificate_groups:
