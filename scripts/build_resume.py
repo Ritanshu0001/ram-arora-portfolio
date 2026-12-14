@@ -90,13 +90,13 @@ c.restoreState()
 y = min(y, H - 99)
 
 section('Professional summary')
-para('Economics (Honors) graduate pursuing an MBA at Lovely Professional University, with a co-authored corporate finance study selected for publication, a brand and sales project that reported INR 51,650 in team sales, and Six Sigma Foundations coursework. Seeking early-career opportunities in finance, marketing and operations, working in Excel and Power BI.')
+para('Economics (Honors) graduate pursuing an MBA at Lovely Professional University, with a co-authored corporate finance study selected for publication, a brand and sales project that reported INR 51,650 in team sales, and introductory Six Sigma coursework. Seeking early-career opportunities in finance, marketing and operations; works mainly in Excel and is learning Power BI.')
 
 section('Skills and interests')
 para('<b>Finance:</b> Financial Statement &amp; Ratio Analysis, Capital Structure, Peer Benchmarking, Capital Markets, Accounting Basics')
 para('<b>Marketing and sales:</b> Digital Marketing, Social Media (Instagram), STP, Branding &amp; Packaging, Sales')
-para('<b>Operations:</b> Business Operations, Process Improvement, Six Sigma Foundations')
-para('<b>Tools:</b> MS Excel, Power BI, PowerPoint, Google Sheets, MS Office')
+para('<b>Operations:</b> Business Operations, Process Improvement basics, Six Sigma Foundations (basic)')
+para('<b>Tools:</b> MS Excel, PowerPoint, Google Sheets, MS Office, Power BI (beginner)')
 para('<b>Strengths:</b> Communication, Negotiation, Adaptability, Problem Solving')
 para('<b>Languages:</b> English, Hindi, Punjabi')
 
