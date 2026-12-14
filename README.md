@@ -23,4 +23,6 @@ For GitHub Pages, select the main branch and repository root in the Pages settin
 
 ## Update the resume
 
-Install Python's reportlab package, then run `python3 scripts/build_resume.py` to regenerate documents/Ram_Arora_Resume.pdf. Refresh assets/resume-preview.png with Poppler after changing the PDF, e.g. `pdftoppm -png -singlefile -scale-to-x 775 -scale-to-y -1 documents/Ram_Arora_Resume.pdf assets/resume-preview`, and bump the `?v=` query on the resume links in index.html.
+The resume follows the LPU MBA CV format. Edit documents/Ram_Arora_Resume.docx in Word, export it to documents/Ram_Arora_Resume.pdf, then refresh the preview with Poppler: `pdftoppm -png -singlefile -scale-to-x 775 -scale-to-y -1 documents/Ram_Arora_Resume.pdf assets/resume-preview`, and bump the `?v=` query on the resume links in index.html.
+
+scripts/build_resume.py generates the earlier one-page layout and is kept for reference only.
