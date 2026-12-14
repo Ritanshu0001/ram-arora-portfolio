@@ -93,3 +93,15 @@
 /* Let the mobile navigation leave the screen with the document. */
 @media(max-width:700px){.site-header{position:absolute}html{scroll-padding-top:18px}}
 @media(prefers-reduced-motion:reduce){.certificate-card,.research-visual a{transition:none}html{scroll-behavior:auto}}
+
+/* Career aspiration, industrial visit learning note and next steps */
+.aspiration{border-left:2px solid var(--accent);padding:2px 0 2px 22px;margin:0 0 36px}
+.aspiration-label{display:block;font-size:9px;font-weight:700;letter-spacing:.14em;color:var(--accent-2);margin-bottom:12px}
+.about-copy .aspiration p{font:500 19px/1.55 var(--display);letter-spacing:-.02em;color:#1b1f27;margin:0}
+.case-learning-label{color:#e2e5e9;font-weight:600}
+.growth-section{background:#fff;border-top:1px solid #e3e5e3}
+.growth-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;border-top:1px solid #e7e8e6}
+.growth-list li{padding:22px 0;border-bottom:1px solid #e7e8e6;display:grid;grid-template-columns:170px 1fr;gap:18px;font-size:14px;line-height:1.75;color:#5c626c}
+.growth-list li span{color:#202631;font-weight:600}
+@media(max-width:900px){.growth-list{grid-template-columns:1fr}}
+@media(max-width:700px){.about-copy .aspiration p{font-size:17px}.growth-list li{grid-template-columns:1fr;gap:4px;font-size:13px}}

@@ -108,14 +108,18 @@ y -= 3
 entry('Disease Burden and Life Expectancy Trends')
 para('Academic project on implications for the pharmaceutical and health insurance sectors.', color=MUTED)
 
+section('Industry exposure')
+entry('Industrial Visit and Operations Study | S.S. Metal Industries, Jalandhar', 'Nov 2026', 'Group project | Operations Management and Research-1 | OPRM639')
+bullet('Mapped a machining job shop\'s 17-step process flow on site, identified milling as the bottleneck and built a hazard register.')
+bullet('Proposed a U-shaped layout cutting travel per load by about 31%, plus 5S, simple registers and set-up reduction.')
+
 section('Academic projects')
 entry('Rooh-e-Attar | Marketing &amp; Sales', 'Group project')
 bullet('Co-developed an affordable attar brand for students and young professionals; the team reported <b>INR 51,650 in sales revenue</b>.')
 bullet('Applied STP, brand identity and packaging; promoted products through Instagram posts, reels and stories.')
 y -= 3
 entry('Project CONNECT | Reliance Industries Limited Case Study', 'Oct 2026', 'MBA group project | Organizational Behaviour | MGNM581')
-bullet('Proposed six initiatives to improve communication and engagement among contract workers.')
-bullet('Designed a "You Spoke, We Acted" process to record suggestions, assign responsibility and track follow-up.')
+bullet('Proposed six initiatives to improve communication and engagement among contract workers, with a feedback tracker.')
 y -= 3
 entry('Comparative Health &amp; Socio-Economic Study', 'Oct 2026')
 bullet('Compared 12 World Bank indicators across India, China and the US (2019-2023) using statistics and regression.')
