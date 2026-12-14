@@ -119,3 +119,10 @@
 .contact-social:first-child .brand-icon{color:#0a66c2}
 .contact-social:nth-child(2) .brand-icon{color:#181717}
 @media(max-width:700px){.hero-actions{flex-wrap:wrap!important;gap:14px!important}.social-button{height:48px;padding:0 16px;font-size:11px}}
+
+/* Even spacing: the résumé, LinkedIn and GitHub buttons share one gap and one height */
+.hero-actions{gap:14px!important;align-items:center}
+.social-buttons{display:contents}
+.hero-actions .resume-block{margin:0}
+.social-button{height:58px;box-sizing:border-box}
+@media(max-width:700px){.hero-actions{gap:12px!important;row-gap:12px!important}.social-buttons{display:flex;gap:12px;flex-basis:100%}.social-button{height:54px}}
