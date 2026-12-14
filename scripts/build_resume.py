@@ -23,7 +23,7 @@ ACCENT = colors.HexColor('#283D6A')
 MUTED = colors.HexColor('#526071')
 RULE = colors.HexColor('#B9C3D0')
 c = canvas.Canvas(str(OUTPUT), pagesize=A4, pageCompression=1)
-c.setTitle('Ram Arora Resume - Finance, Operations and Supply Chain')
+c.setTitle('Ram Arora Resume - Marketing, Sales and Business Analytics')
 c.setAuthor('Ram Arora')
 c.setSubject('Education, academic projects, research and certifications')
 y = H - 31
@@ -75,7 +75,7 @@ c.setFillColor(ACCENT)
 c.setFont('Helvetica-Bold', 24)
 c.drawString(LEFT, y - 23, 'Ram Arora')
 y -= 31
-para('FINANCE  |  OPERATIONS  |  SUPPLY CHAIN', size=9, leading=12, color=ACCENT)
+para('MARKETING  |  SALES  |  BUSINESS ANALYTICS', size=9, leading=12, color=ACCENT)
 para('<link href="https://ramarora09.com" color="#283D6A">ramarora09.com</link>  |  <link href="mailto:ramarora0132@gmail.com" color="#283D6A">ramarora0132@gmail.com</link>', size=8.5, leading=11)
 para('<link href="https://www.linkedin.com/in/ram-arora-7a7316354/" color="#283D6A">linkedin.com/in/ram-arora-7a7316354/</link>  |  +91 6395929182', size=8.5, leading=11)
 
@@ -90,27 +90,19 @@ c.restoreState()
 y = min(y, H - 99)
 
 section('Professional summary')
-para('Economics (Honors) graduate pursuing an MBA at Lovely Professional University, with academic work in corporate finance, statistical research and product marketing. Seeking opportunities in finance, operations and supply chain management. Brings Excel-based analysis and Six Sigma Foundations coursework in business operations and process improvement.')
+para('Economics (Honors) graduate pursuing an MBA at Lovely Professional University, with team project work in brand building, social media promotion and product sales, and data analysis in Excel, Power BI and Python. Seeking early-career opportunities in marketing, sales and business analysis, supported by a grounding in finance and financial statement analysis.')
 
 section('Skills and interests')
-para('<b>Finance:</b> Financial Statement &amp; Ratio Analysis, Capital Structure Analysis, Peer Benchmarking, Accounting Basics, Investment Research, Portfolio Tracking')
-para('<b>Operations foundations:</b> Business Operations, Process Improvement, Six Sigma Foundations')
-para('<b>Supply chain interests:</b> Supply Chain Management, Inventory Planning, Procurement, Logistics')
-para('<b>Tools:</b> MS Excel, MS Office, PowerPoint, Google Sheets')
-para('<b>Strengths:</b> Negotiation, Adaptability, Business Analysis, Communication, Analytical Thinking')
+para('<b>Marketing:</b> Digital Marketing, Social Media (Instagram), Segmentation, Targeting &amp; Positioning, Branding &amp; Packaging')
+para('<b>Sales:</b> Sales Effectiveness, Customer Communication, Negotiation')
+para('<b>Analytics and tools:</b> MS Excel, Power BI, Python (pandas, Matplotlib), PowerPoint, Google Sheets, MS Office')
+para('<b>Finance:</b> Financial Statement &amp; Ratio Analysis, Peer Benchmarking, Capital Markets, Six Sigma Foundations')
+para('<b>Strengths:</b> Adaptability, Business Analysis, Communication, Analytical Thinking')
 para('<b>Languages:</b> English, Hindi, Punjabi')
-
-section('Research and publications')
-entry('An Analysis of Sources of Finance and Financing Strategy of Exide Industries Limited', 'Sep 2026', 'Co-author | Corporate Finance I | Selected for publication')
-bullet('Analyzed financing sources, capital structure and financial performance over FY2021-22 to FY2025-26.')
-bullet('Benchmarked Exide against Amara Raja and HBL Engineering using financial ratios and annual reports.')
-y -= 3
-entry('Disease Burden and Life Expectancy Trends')
-para('Academic project on implications for the pharmaceutical and health insurance sectors.', color=MUTED)
 
 section('Academic projects')
 entry('Rooh-e-Attar | Marketing &amp; Sales', 'Group project')
-bullet('Co-developed an affordable attar brand; the team reported <b>INR 51,650 in sales revenue</b>.')
+bullet('Co-developed an affordable attar brand for students and young professionals; the team reported <b>INR 51,650 in sales revenue</b>.')
 bullet('Applied STP, brand identity and packaging; promoted products through Instagram posts, reels and stories.')
 y -= 3
 entry('Comparative Health &amp; Socio-Economic Study', 'Oct 2026')
@@ -118,34 +110,28 @@ bullet('Analyzed 12 World Bank indicators across India, China and the US (2019-2
 bullet('Used Python, pandas, SciPy and Matplotlib for descriptive statistics, correlation, regression and forecasting.')
 y -= 3
 entry('Project CONNECT | Reliance Industries Limited Case Study', 'Oct 2026', 'MBA group project | Organizational Behaviour | MGNM581')
-bullet('Proposed six initiatives to improve communication and engagement among contract workers.')
-bullet('Proposed a "You Spoke, We Acted" feedback process to record suggestions, assign responsibility and track follow-up.')
+bullet('Proposed six initiatives to improve communication and engagement among contract workers, including a "You Spoke, We Acted" feedback process.')
+
+section('Research and publications')
+entry('An Analysis of Sources of Finance and Financing Strategy of Exide Industries Limited', 'Sep 2026', 'Co-author | Corporate Finance I | Selected for publication')
+bullet('Analyzed financing sources, capital structure and financial performance over FY2021-22 to FY2025-26, benchmarked against Amara Raja and HBL Engineering.')
+y -= 3
+entry('Disease Burden and Life Expectancy Trends')
+para('Academic project on implications for the pharmaceutical and health insurance sectors.', color=MUTED)
 
 section('Certifications and learning')
-certificates = [
- ('Six Sigma Foundations | LinkedIn Learning', 'Nov 18, 2026'),
- ('Understanding Capital Markets | LinkedIn Learning', 'Nov 17, 2026'),
- ('Managing Your Personal Investments | LinkedIn Learning', 'Oct 2026'),
- ('Asset Classes and Financial Market Fundamentals | LinkedIn Learning', 'Oct 2026'),
- ('Corporate Finance Foundations | LinkedIn Learning', 'Oct 2026'),
- ('Artificial Intelligence and Business Strategy | LinkedIn Learning', 'Sep 2026'),
- ('NISM Series XII - Securities Market Foundation', ''),
- ('Financial Markets Management (NSQF Level 4) | CBSE / NSE Academy', 'May 2023'),
- ('NISM Series V-A - Mutual Fund Distributor Certification', 'Pursuing'),
- ('AI Literacy Essentials Program | EY', ''),
- ('Excel Modelling and Stock Trading', ''),
+para('LinkedIn Learning unless noted.', size=8.1, leading=10, color=MUTED, gap=2)
+certificate_groups = [
+ ('Marketing &amp; sales', 'Digital Marketing Foundations (Dec 2026); Prepare Yourself for a Career in Sales (Dec 2026)'),
+ ('Data &amp; analytics', 'Excel: Managing and Analyzing Data (Nov 2026); Power BI Essential Training (Nov 2026)'),
+ ('Strategy &amp; operations', 'Six Sigma Foundations (Nov 2026); Artificial Intelligence and Business Strategy (Sep 2026); AI Literacy Essentials Program, EY'),
+ ('Finance &amp; markets', 'Derivatives Fundamentals (Nov 2026); Understanding Capital Markets (Nov 2026); Managing Your Personal Investments, Asset Classes and Financial Market Fundamentals, Corporate Finance Foundations (Oct 2026); NISM Series XII - Securities Market Foundation; Financial Markets Management, NSQF Level 4, CBSE / NSE Academy (May 2023); Excel Modelling and Stock Trading; NISM Series V-A - Mutual Fund Distributor (pursuing)'),
 ]
-for text, date in certificates:
-    top = y
-    para(text, width=WIDTH - 80)
-    if date:
-        c.setFillColor(MUTED)
-        c.setFont('Helvetica', 8.2)
-        c.drawRightString(RIGHT, top - BODY, date)
+for label, text in certificate_groups:
+    para(f'<b>{label}:</b> {text}', gap=1.5)
 
 section('Campus activities')
-bullet('Organized and led personal finance and investment workshops for the Economics Society at PU.')
-bullet('Member of the Commerce and Management Society at PU.')
+bullet('Organized and led personal finance and investment workshops for the Economics Society at PU; member of the Commerce and Management Society at PU.')
 
 section('Education')
 entry('Lovely Professional University | Phagwara, Punjab', '2026 - 2028')
