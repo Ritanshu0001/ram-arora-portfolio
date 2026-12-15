@@ -126,3 +126,9 @@
 .hero-actions .resume-block{margin:0}
 .social-button{height:58px;box-sizing:border-box}
 @media(max-width:700px){.hero-actions{gap:12px!important;row-gap:12px!important}.social-buttons{display:flex;gap:12px;flex-basis:100%}.social-button{height:54px}}
+
+/* Show all / show fewer certificates */
+.certificate-more{display:flex;justify-content:center;margin-top:40px}
+.certificate-more[hidden]{display:none}
+.certificate-more-button{cursor:pointer;border:1px solid #171a21;background:transparent;color:#171a21;border-radius:3px;padding:15px 26px;font-family:inherit;font-size:11px;font-weight:600;line-height:1;letter-spacing:.06em;text-transform:uppercase;transition:background .18s,color .18s}
+.certificate-more-button:hover,.certificate-more-button:focus-visible{background:#171a21;color:#fff}

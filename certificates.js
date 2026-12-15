@@ -7,18 +7,43 @@
     finance: 'finance and markets ',
     marketing: 'marketing and sales ',
     operations: 'operations and strategy ',
-    tools: 'Excel and Power BI '
+    tools: 'Excel and Power BI ',
+    ai: 'AI and digital skills '
   };
+  const LIMIT = 9;
+  const more = document.querySelector('.certificate-more');
+  const moreButton = more?.querySelector('button');
+  let category = 'all';
+  let expanded = false;
+  function applyFilter() {
+    const matching = cards.filter(card => category === 'all' || card.dataset.category === category);
+    const collapsible = category === 'all' && matching.length > LIMIT;
+    cards.forEach(card => { card.hidden = !matching.includes(card); });
+    if (collapsible && !expanded) matching.slice(LIMIT).forEach(card => { card.hidden = true; });
+    if (more) {
+      more.hidden = !collapsible;
+      moreButton.textContent = expanded ? 'Show fewer certificates' : `Show all ${matching.length} certificates`;
+      moreButton.setAttribute('aria-expanded', String(expanded));
+    }
+    const shown = cards.filter(card => !card.hidden).length;
+    results.textContent = shown < matching.length
+      ? `Showing ${shown} of ${matching.length} certificates.`
+      : `Showing ${shown} ${categoryLabels[category] || ''}certificate${shown === 1 ? '' : 's'}.`;
+  }
   filters.forEach(button => button.addEventListener('click', () => {
-    const category = button.dataset.filter;
+    category = button.dataset.filter;
     filters.forEach(item => {
       item.classList.toggle('is-active', item === button);
       item.setAttribute('aria-pressed', String(item === button));
     });
-    cards.forEach(card => { card.hidden = category !== 'all' && card.dataset.category !== category; });
-    const count = cards.filter(card => !card.hidden).length;
-    results.textContent = `Showing ${count} ${categoryLabels[category] || ''}certificate${count === 1 ? '' : 's'}.`;
+    applyFilter();
   }));
+  moreButton?.addEventListener('click', () => {
+    expanded = !expanded;
+    applyFilter();
+    if (!expanded) document.querySelector('.certificate-toolbar')?.scrollIntoView({ block: 'start' });
+  });
+  applyFilter();
   const dialog = document.querySelector('.certificate-dialog');
   const image = document.getElementById('viewer-image');
   const title = document.getElementById('viewer-title');
