@@ -2,7 +2,7 @@
 
 A responsive static portfolio focused on finance, marketing and operations, prepared for ramarora09.com.
 
-Includes a professional portrait, biography, education, finance research and marketing and operations projects, 21 filterable certificate previews (finance and markets, marketing and sales, operations and strategy, Excel and Power BI, AI and digital skills), with the first nine shown until "Show all" is pressed, contact links and an updated one-page resume. Projects include the Exide and Bharat Electronics finance studies, the S.S. Metal Industries industrial visit, Rooh-e-Attar, GymPulse (HR app design), a comparative health study and Project CONNECT. Report PDFs published here omit cover and peer-rating pages and any third-party contact details.
+Includes a professional portrait, biography, education, finance research and marketing and operations projects, 22 filterable certificate previews (finance and markets, marketing and sales, operations and strategy, Excel and Power BI, AI and digital skills), with the first nine shown until "Show all" is pressed, contact links and an updated one-page resume. Projects include the Exide and Bharat Electronics finance studies, the S.S. Metal Industries industrial visit, Rooh-e-Attar, GymPulse (HR app design), a comparative health study and Project CONNECT. Report PDFs published here omit cover and peer-rating pages and any third-party contact details.
 
 ## Run or deploy
 
